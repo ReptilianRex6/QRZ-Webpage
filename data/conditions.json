@@ -1,11 +1,11 @@
 {
   "source": "n0nbh",
   "stale": false,
-  "updated": "30 Nov 2026 0624 GMT",
+  "updated": "30 Nov 2026 0652 GMT",
   "sfi": "102",
-  "k": "1",
+  "k": "2",
   "a": "11",
-  "geo": "VR QUIET",
+  "geo": "QUIET",
   "bands": [
     {
       "m": 80,
