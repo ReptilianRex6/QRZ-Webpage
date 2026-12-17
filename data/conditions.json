@@ -1,15 +1,15 @@
 {
-  "source": "noaa",
+  "source": "n0nbh",
   "stale": false,
-  "updated": "17 Dec 2026 02:43 UTC",
-  "sfi": "89",
-  "k": "2.33",
-  "a": "7",
-  "geo": "QUIET",
+  "updated": "17 Dec 2026 0310 GMT",
+  "sfi": "0",
+  "k": "1",
+  "a": "8",
+  "geo": "VR QUIET",
   "bands": [
     {
       "m": 80,
-      "day": "Poor",
+      "day": "Fair",
       "night": "Good"
     },
     {
@@ -19,12 +19,12 @@
     },
     {
       "m": 20,
-      "day": "Good",
-      "night": "Fair"
+      "day": "Poor",
+      "night": "Poor"
     },
     {
       "m": 15,
-      "day": "Fair",
+      "day": "Poor",
       "night": "Poor"
     },
     {
