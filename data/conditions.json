@@ -1,26 +1,26 @@
 {
   "source": "n0nbh",
   "stale": false,
-  "updated": "29 Dec 2026 1227 GMT",
+  "updated": "29 Dec 2026 1238 GMT",
   "sfi": "105",
-  "k": "4",
+  "k": "1",
   "a": "6",
-  "geo": "ACTIVE",
+  "geo": "VR QUIET",
   "bands": [
     {
       "m": 80,
-      "day": "Poor",
-      "night": "Fair"
+      "day": "Fair",
+      "night": "Good"
     },
     {
       "m": 40,
-      "day": "Poor",
-      "night": "Fair"
+      "day": "Fair",
+      "night": "Good"
     },
     {
       "m": 20,
-      "day": "Fair",
-      "night": "Fair"
+      "day": "Good",
+      "night": "Good"
     },
     {
       "m": 15,
