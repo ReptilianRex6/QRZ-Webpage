@@ -1,21 +1,21 @@
 {
   "source": "n0nbh",
   "stale": false,
-  "updated": "02 Jan 2027 0613 GMT",
+  "updated": "02 Jan 2027 0630 GMT",
   "sfi": "112",
-  "k": "3",
+  "k": "2",
   "a": "14",
-  "geo": "UNSETTLD",
+  "geo": "QUIET",
   "bands": [
     {
       "m": 80,
-      "day": "Poor",
-      "night": "Fair"
+      "day": "Fair",
+      "night": "Good"
     },
     {
       "m": 40,
-      "day": "Poor",
-      "night": "Fair"
+      "day": "Fair",
+      "night": "Good"
     },
     {
       "m": 20,
