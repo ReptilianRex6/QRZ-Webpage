@@ -1,35 +1,35 @@
 {
-  "source": "noaa",
+  "source": "n0nbh",
   "stale": false,
-  "updated": "02 Jan 2027 00:16 UTC",
+  "updated": "02 Jan 2027 0043 GMT",
   "sfi": "112",
-  "k": "0",
+  "k": "3",
   "a": "14",
-  "geo": "QUIET",
+  "geo": "UNSETTLD",
   "bands": [
     {
       "m": 80,
       "day": "Poor",
-      "night": "Good"
+      "night": "Fair"
     },
     {
       "m": 40,
-      "day": "Fair",
-      "night": "Good"
+      "day": "Poor",
+      "night": "Fair"
     },
     {
       "m": 20,
       "day": "Good",
-      "night": "Fair"
+      "night": "Good"
     },
     {
       "m": 15,
       "day": "Fair",
-      "night": "Poor"
+      "night": "Fair"
     },
     {
       "m": 10,
-      "day": "Fair",
+      "day": "Poor",
       "night": "Poor"
     }
   ]
